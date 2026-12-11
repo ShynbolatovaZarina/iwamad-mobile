@@ -32,6 +32,9 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+# the build is made by GitHub Actions, never committed
+docs/
 
 # typescript
 *.tsbuildinfo
